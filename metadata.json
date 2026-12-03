@@ -1,0 +1,6 @@
+{
+  "name": "AI Study Assistant",
+  "description": "Enter any educational topic to get a simple English explanation, short summary, 5 important points, and 5 interactive MCQs powered by Google Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
